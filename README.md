@@ -10,7 +10,7 @@ A 3D arcade racing game built with **Godot 4.7** (Forward Plus & Jolt Physics).
 
 - Arcade-style vehicle controls (car and motorcycle scenes included)
 - 3 playable levels (`level_1`, `level_2`, `level_3`) with GridMap-based tracks
-- AI opponent vehicles following track paths
+- Opponent vehicles following track paths
 - Race manager, main menu, level select, pause menu, and loading screen
 - Persistent progress tracking (`Progress` autoload)
 - Dynamic music player and racing soundtrack
@@ -33,7 +33,7 @@ A 3D arcade racing game built with **Godot 4.7** (Forward Plus & Jolt Physics).
 - `audio/` – Sound effects and music tracks
 - `menu/` – Main menu, level select, pause menu, loading screen, music player, fonts, and scripts
 - `models/` – 3D vehicle, track, and decoration `.glb` models, textures, and `MeshLibrary`
-- `scenes/` – Vehicle scenes, AI vehicle scene, environment, and `levels/` (`level_1.tscn` – `level_3.tscn`)
+- `scenes/` – Vehicle scenes, opponent vehicle scene, environment, and `levels/` (`level_1.tscn` – `level_3.tscn`)
 - `scripts/` – Gameplay scripts (`vehicle.gd`, `vehicle-motorcycle.gd`, `ai_vehicle.gd`, `race_manager.gd`, `track_path.gd`, `level_music.gd`, `view.gd`)
 - `sprites/` – 2D particle sprites
 
