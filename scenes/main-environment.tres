@@ -1,0 +1,44 @@
+[gd_resource type="Environment" format=3 uid="uid://c3bs0wfxpri8g"]
+
+[sub_resource type="Gradient" id="Gradient_cloud"]
+offsets = PackedFloat32Array(0.5, 0.8)
+colors = PackedColorArray(0, 0, 0, 1, 0.85, 0.85, 0.85, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_cloud"]
+frequency = 0.006
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_cloud"]
+width = 1024
+noise = SubResource("FastNoiseLite_cloud")
+color_ramp = SubResource("Gradient_cloud")
+seamless = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lg8b7"]
+sky_top_color = Color(0.16, 0.42, 0.82, 1)
+sky_horizon_color = Color(0.66, 0.8, 0.95, 1)
+sky_curve = 0.12
+sky_cover = SubResource("NoiseTexture2D_cloud")
+ground_bottom_color = Color(0.36, 0.55, 0.5, 1)
+ground_horizon_color = Color(0.66, 0.8, 0.95, 1)
+
+[sub_resource type="Sky" id="Sky_7bk1c"]
+sky_material = SubResource("ProceduralSkyMaterial_lg8b7")
+
+[resource]
+background_mode = 2
+background_color = Color(0.6756064, 0.76438403, 0.97408944, 1)
+sky = SubResource("Sky_7bk1c")
+ambient_light_source = 2
+ambient_light_color = Color(0.6144546, 0.7034585, 0.81702733, 1)
+tonemap_mode = 2
+tonemap_exposure = 0.9
+ssao_enabled = true
+ssao_intensity = 4.0
+ssao_power = 2.5
+ssil_enabled = true
+ssil_radius = 3.0
+ssil_intensity = 1.25
+glow_enabled = true
+glow_levels/2 = 0.6
+glow_levels/3 = 0.6
+glow_strength = 1.25

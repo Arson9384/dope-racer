@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dpirrrpoffwhp"]
+
+[ext_resource type="PackedScene" uid="uid://d23emkuujxfjp" path="res://menu/Scenes/pause_menu.tscn" id="1_7kj6o"]
+
+[node name="PauseLayer" type="CanvasLayer" unique_id=1567555710]
+layer = 10
+
+[node name="PauseMenu" parent="." unique_id=1541149733 instance=ExtResource("1_7kj6o")]

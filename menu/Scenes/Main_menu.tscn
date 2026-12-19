@@ -1,0 +1,261 @@
+[gd_scene format=3 uid="uid://d31ihcro2aht5"]
+
+[ext_resource type="Script" uid="uid://bm3n5qxbgdc6" path="res://menu/Scripts/Main_menu.gd" id="1_074w1"]
+[ext_resource type="Script" uid="uid://bhbl6of1ppecw" path="res://menu/Scripts/AudioPlayer.gd" id="3_xwboo"]
+[ext_resource type="FontFile" uid="uid://n468eumr1mev" path="res://menu/Fonts/Kenney Future Narrow.ttf" id="3_yst1x"]
+[ext_resource type="Script" uid="uid://d1wfgrwfgqiy3" path="res://menu/Scripts/fullscreen_control.gd" id="4_xwboo"]
+[ext_resource type="Script" uid="uid://qf10w0fjpipi" path="res://menu/Scripts/scale_control.gd" id="6_074w1"]
+
+[sub_resource type="Theme" id="7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_inwpd"]
+bg_color = Color(0.815686, 0.0431373, 0.0431373, 1)
+border_width_bottom = 15
+border_color = Color(0.678431, 0.0352941, 0.0352941, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yst1x"]
+bg_color = Color(0.815686, 0.0431373, 0.0431373, 1)
+border_width_top = 15
+border_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="FontFile" id="FontFile_ehbya"]
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="Theme" id="4"]
+default_font = SubResource("FontFile_ehbya")
+Button/styles/hover = SubResource("StyleBoxFlat_inwpd")
+Button/styles/normal = SubResource("StyleBoxFlat_inwpd")
+Button/styles/pressed = SubResource("StyleBoxFlat_yst1x")
+
+[sub_resource type="StyleBoxLine" id="12"]
+color = Color(0.976471, 0.976471, 0.976471, 1)
+thickness = 8
+
+[sub_resource type="StyleBoxLine" id="13"]
+color = Color(0.815686, 0.0431373, 0.0431373, 1)
+thickness = 8
+
+[node name="Main_Menu" type="Control" unique_id=1541149733]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_074w1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1547813486]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 1, 1, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1821647365]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -340.5
+offset_right = 340.5
+offset_bottom = 108.0
+grow_horizontal = 2
+theme = SubResource("7")
+theme_override_colors/font_color = Color(0.796078, 0.0745098, 0.0745098, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 90
+text = "  Dope Racer"
+
+[node name="Version" type="Label" parent="." unique_id=138316219]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 430.0
+offset_top = 600.0
+offset_right = 626.0
+offset_bottom = 693.0
+grow_horizontal = 2
+theme = SubResource("7")
+theme_override_colors/font_color = Color(0.04750903, 0.2968561, 0.27332655, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 40
+text = "v0.01"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=783171638]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -151.0
+offset_top = -172.5
+offset_right = 123.0
+offset_bottom = 172.5
+scale = Vector2(1.20339, 1.20339)
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Play" type="Button" parent="VBoxContainer" unique_id=1812382110]
+layout_mode = 2
+theme = SubResource("4")
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 50
+text = " Play"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=1381583782]
+layout_mode = 2
+theme = SubResource("4")
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 50
+text = " Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=161245887]
+layout_mode = 2
+theme = SubResource("4")
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 50
+text = " Quit"
+
+[node name="Panel" type="Panel" parent="." unique_id=708305348]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -341.5
+offset_top = -231.0
+offset_right = 341.5
+offset_bottom = 231.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Back" type="Button" parent="Panel" unique_id=1903261334]
+layout_mode = 0
+offset_left = 226.5
+offset_top = 353.0
+offset_right = 500.5
+offset_bottom = 452.0
+theme = SubResource("4")
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 50
+text = "Back"
+
+[node name="Label" type="Label" parent="Panel" unique_id=1235410913]
+layout_mode = 0
+offset_left = 226.5
+offset_top = 20.0
+offset_right = 500.5
+offset_bottom = 104.0
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 60
+text = "Settings"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1470203740]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -266.5
+offset_top = -97.5
+offset_right = 266.5
+offset_bottom = 97.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1449197945]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer" unique_id=2049409769]
+layout_mode = 2
+layout_direction = 2
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 25
+text = "Music Volume"
+
+[node name="AudioControl" type="HSlider" parent="Panel/VBoxContainer/HBoxContainer" unique_id=2081099131]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/slider = SubResource("12")
+theme_override_styles/grabber_area = SubResource("13")
+theme_override_styles/grabber_area_highlight = SubResource("13")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("3_xwboo")
+audio_bus_name = "Music"
+
+[node name="FullscreenControl" type="CheckBox" parent="Panel/VBoxContainer" unique_id=2010157548]
+layout_mode = 2
+layout_direction = 3
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 30
+text = "Fullscreen"
+alignment = 2
+icon_alignment = 2
+script = ExtResource("4_xwboo")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=138494374]
+layout_mode = 2
+theme_override_constants/separation = 11
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer2" unique_id=421194924]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 25
+text = "3D Scale"
+
+[node name="ScaleControl" type="OptionButton" parent="Panel/VBoxContainer/HBoxContainer2" unique_id=1904473988]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_yst1x")
+theme_override_font_sizes/font_size = 25
+selected = 0
+item_count = 4
+popup/item_0/text = "100%"
+popup/item_0/id = 0
+popup/item_1/text = "75%"
+popup/item_1/id = 1
+popup/item_2/text = "50%"
+popup/item_2/id = 2
+popup/item_3/text = "25%"
+popup/item_3/id = 3
+script = ExtResource("6_074w1")
+
+[connection signal="value_changed" from="Panel/VBoxContainer/HBoxContainer/AudioControl" to="Panel/VBoxContainer/HBoxContainer/AudioControl" method="_on_value_changed"]
+[connection signal="toggled" from="Panel/VBoxContainer/FullscreenControl" to="Panel/VBoxContainer/FullscreenControl" method="_on_toggled"]
+[connection signal="item_selected" from="Panel/VBoxContainer/HBoxContainer2/ScaleControl" to="Panel/VBoxContainer/HBoxContainer2/ScaleControl" method="_on_item_selected"]

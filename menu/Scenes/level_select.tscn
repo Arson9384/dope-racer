@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://c284m16i56lsm"]
+
+[ext_resource type="Script" uid="uid://du2iknnsildmp" path="res://menu/Scripts/level_select.gd" id="1_nkys2"]
+[ext_resource type="FontFile" uid="uid://n468eumr1mev" path="res://menu/Fonts/Kenney Future Narrow.ttf" id="2_lx4vd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_megyo"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.078431375, 0.08627451, 0.11372549, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.22745098, 0.23921569, 0.28235295, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ujk5d"]
+bg_color = Color(0.88235295, 0.11372549, 0.18039216, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.3529412, 0.37254903, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ooua1"]
+bg_color = Color(0.20337167, 0.2280871, 0.29595134, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.88235295, 0.11372549, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gk03p"]
+bg_color = Color(0.60784316, 0.07450981, 0.1254902, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.88235295, 0.11372549, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="Theme" id="Theme_n4y2n"]
+Button/styles/disabled = SubResource("StyleBoxFlat_megyo")
+Button/styles/hover = SubResource("StyleBoxFlat_ujk5d")
+Button/styles/normal = SubResource("StyleBoxFlat_ooua1")
+Button/styles/pressed = SubResource("StyleBoxFlat_gk03p")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2sqnl"]
+bg_color = Color(0.815686, 0.0431373, 0.0431373, 1)
+border_width_bottom = 15
+border_color = Color(0.678431, 0.0352941, 0.0352941, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_72w8f"]
+bg_color = Color(0.815686, 0.0431373, 0.0431373, 1)
+border_width_top = 15
+border_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="FontFile" id="FontFile_s6o25"]
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="Theme" id="Theme_kb5mc"]
+default_font = SubResource("FontFile_s6o25")
+Button/styles/hover = SubResource("StyleBoxFlat_2sqnl")
+Button/styles/normal = SubResource("StyleBoxFlat_2sqnl")
+Button/styles/pressed = SubResource("StyleBoxFlat_72w8f")
+
+[node name="LevelSelect" type="Control" unique_id=923473037]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_n4y2n")
+script = ExtResource("1_nkys2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=261192725]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 1, 1, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1568238286]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -389.0
+offset_right = 389.0
+offset_bottom = 113.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.79607844, 0.07450981, 0.07450981, 1)
+theme_override_colors/font_shadow_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("2_lx4vd")
+theme_override_font_sizes/font_size = 100
+text = "Select Level"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1298391617]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -391.0
+offset_top = -64.5
+offset_right = 391.0
+offset_bottom = 64.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer" unique_id=903034192]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 3
+
+[node name="Track1" type="Button" parent="CenterContainer/GridContainer" unique_id=1905837031]
+layout_mode = 2
+theme_override_constants/align_to_largest_stylebox = 1
+theme_override_fonts/font = ExtResource("2_lx4vd")
+theme_override_font_sizes/font_size = 50
+text = "Level1
+ (Tutorial)"
+
+[node name="Track2" type="Button" parent="CenterContainer/GridContainer" unique_id=1744347432]
+layout_mode = 2
+theme_override_constants/align_to_largest_stylebox = 1
+theme_override_fonts/font = ExtResource("2_lx4vd")
+theme_override_font_sizes/font_size = 50
+text = " Level2"
+
+[node name="Track3" type="Button" parent="CenterContainer/GridContainer" unique_id=11948397]
+layout_mode = 2
+theme_override_constants/align_to_largest_stylebox = 1
+theme_override_fonts/font = ExtResource("2_lx4vd")
+theme_override_font_sizes/font_size = 50
+text = " Level3"
+
+[node name="BackButton" type="Button" parent="." unique_id=36770751]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 31.0
+offset_top = -119.0
+offset_right = 305.0
+offset_bottom = -20.0
+grow_vertical = 0
+theme = SubResource("Theme_kb5mc")
+theme_override_fonts/font = ExtResource("2_lx4vd")
+theme_override_font_sizes/font_size = 50
+text = "Back"
